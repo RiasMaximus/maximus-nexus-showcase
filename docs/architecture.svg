@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+<title id="title">MAXIMUS NEXUS conceptual workflow</title>
+<desc id="desc">An engineering objective enters a deterministic control layer. A replaceable execution adapter produces a candidate. Validation and independent review determine acceptance or a blocked result.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7194c0"/></marker>
+</defs>
+<rect width="960" height="270" rx="16" fill="#0b1220"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="34" font-size="12" font-weight="700" letter-spacing="2" fill="#83b5ff">CONCEPTUAL ARCHITECTURE</text>
+<g fill="#16243a" stroke="#344d70" stroke-width="1.5">
+<rect x="28" y="77" width="152" height="112" rx="12"/>
+<rect x="210" y="77" width="176" height="112" rx="12"/>
+<rect x="416" y="77" width="172" height="112" rx="12"/>
+<rect x="618" y="77" width="174" height="112" rx="12"/>
+<rect x="822" y="77" width="110" height="112" rx="12" fill="#123c35" stroke="#32715e"/>
+</g>
+<g stroke="#7194c0" stroke-width="2" marker-end="url(#arrow)">
+<path d="M180 133H207"/><path d="M386 133H413"/><path d="M588 133H615"/><path d="M792 133H819"/>
+</g>
+<g font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">
+<text x="104" y="116">Objective</text><text x="298" y="116">Control layer</text>
+<text x="502" y="116">Execution</text><text x="705" y="116">Verification</text><text x="877" y="116">Decision</text>
+</g>
+<g font-size="12" fill="#a8b9d0" text-anchor="middle">
+<text x="104" y="141">Task and scope</text>
+<text x="298" y="141">Policy and routing</text><text x="298" y="158">Context and budget</text>
+<text x="502" y="141">Replaceable</text><text x="502" y="158">adapter</text>
+<text x="705" y="141">Validation and</text><text x="705" y="158">independent review</text>
+<text x="877" y="141">Accept or</text><text x="877" y="158">block</text>
+</g>
+<text x="28" y="231" fill="#91a6c3" font-size="13">Conceptual view · The control layer retains authority over the workflow.</text>
+</g>
+</svg>

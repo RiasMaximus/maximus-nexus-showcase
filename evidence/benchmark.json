@@ -1,0 +1,8 @@
+{
+  "measurement": "synthetic evaluator only",
+  "python": "3.12.3",
+  "platform": "Linux",
+  "iterations": 20000,
+  "median_ns": 2880,
+  "p95_ns": 4115
+}
