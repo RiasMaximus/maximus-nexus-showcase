@@ -7,19 +7,19 @@ SPDX-License-Identifier: MPL-2.0
 
 # MAXIMUS Showcase
 
-Fundação para automação determinística de processos. A versão candidata permite validar manifestos locais e planejar dependências de etapas. O plano agrupa etapas que podem ficar prontas ao mesmo tempo. Nenhuma operação do manifesto é executada.
+MAXIMUS Showcase is a foundation for deterministic process automation. It validates local workflow manifests and produces a plan that groups steps into layers by dependency. The planner does not execute any operations in the manifest.
 
-## Para quem serve
+## What it’s for
 
-Desenvolvedores e operadores podem revisar a ordem de uma entrega antes de conectá-la a ferramentas reais. Equipes pequenas podem verificar identificadores, referências e ciclos em um processo declarativo. A execução, a fila, a recuperação e o painel operacional estão no roadmap.
+Developers and operators can use the planner to review the order of work before connecting a workflow to real tools. Small teams can also check identifiers, references, and cycles in a declarative process. Execution, queuing, recovery, and the operational dashboard remain on the roadmap.
 
-A demonstração histórica foi publicada como vitrine do MAXIMUS NEXUS e conserva essa identificação. O pacote showcase usa cenários sintéticos de controle de mudanças e mantém seu painel local. A fundação de manifestos funciona de forma independente. Qualquer integração futura com o Nexus depende dos direitos e das permissões aplicáveis.
+The historical demo retains its original MAXIMUS NEXUS branding. The `showcase` package uses synthetic change-control scenarios and runs its dashboard locally. The manifest validator and planner work independently of Nexus. Any future integration with Nexus depends on the applicable rights and permissions.
 
-## Requisitos
+## Requirements
 
-Python 3.10 ou superior. O validador e a demonstração usam somente a biblioteca padrão. A construção do pacote usa a versão de setuptools registrada em requirements-build.txt.
+Python 3.10 or later. The validator and demo use only the standard library. Package builds use the version of setuptools pinned in `requirements-build.txt`.
 
-## Uso a partir do código
+## Run from source
 
 ~~~bash
 python -m maximus_automation validate examples/release_check.json
@@ -27,15 +27,15 @@ python -m maximus_automation plan examples/release_check.json
 python scripts/check.py
 ~~~
 
-O comando plan retorna camadas em ordem determinística. Um manifesto inválido retorna código 2 e uma mensagem JSON em stderr. Os nomes de operações são identificadores declarativos. Nenhum executor está conectado.
+The `plan` command returns layers in a deterministic order. An invalid manifest exits with code 2 and writes a JSON message to stderr. Operation names are declarative identifiers. No executor is connected.
 
-## Instalação em ambiente virtual
+## Install in a virtual environment
 
 ~~~bash
 python -m venv .venv
 ~~~
 
-Ative o ambiente conforme o sistema ou use diretamente o Python em .venv. Com o ambiente ativo, instale a ferramenta de construção e o pacote.
+Activate the environment for your shell, or use the Python executable inside `.venv` directly. With the environment active, install the build tool and the package.
 
 ~~~bash
 python -m pip install --only-binary=:all: --require-hashes -r requirements-build.txt
@@ -43,9 +43,9 @@ python -m pip install --no-build-isolation --no-deps .
 maximus-automation validate examples/release_check.json
 ~~~
 
-A primeira instalação consulta o índice de pacotes configurado. Em ambiente sem rede, prepare um diretório local com o wheel verificado e use --no-index --find-links DIRETORIO na primeira instalação. O pacote não tem dependências de execução externas.
+The first install uses your configured package index. For an offline install, put the verified wheel in a local directory and add `--no-index --find-links /path/to/wheelhouse` to the first pip command. The package has no external runtime dependencies.
 
-## Demonstração histórica
+## Historical demo
 
 ~~~bash
 python -m showcase accepted
@@ -55,19 +55,21 @@ python -m showcase review
 python -m showcase.web
 ~~~
 
-Abra http://127.0.0.1:8765 para o painel sintético. A arquitetura e as capturas históricas estão em docs/architecture.svg e evidence/. O benchmark existente mede somente o avaliador sintético.
+Open http://127.0.0.1:8765 to view the synthetic dashboard. The [architecture diagram](docs/architecture.svg) and historical screenshots in [evidence/](evidence/) accompany the demo. The included benchmark measures only the synthetic evaluator.
 
-## Documentação
+## Documentation
 
-- [Visão do produto](docs/PRODUCT_VISION.md)
-- [Arquitetura](docs/ARCHITECTURE.md)
-- [Catálogo de módulos](docs/MODULE_ATLAS.md)
-- [Dependências](docs/MODULE_DEPENDENCY_MAP.md)
+- [Product vision](docs/PRODUCT_VISION.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Module catalog](docs/MODULE_ATLAS.md)
+- [Module dependencies](docs/MODULE_DEPENDENCY_MAP.md)
 - [Roadmap](docs/ROADMAP.md)
-- [Instalação e manutenção](docs/INSTALL.md)
-- [Contribuição](CONTRIBUTING.md)
-- [Decisões arquiteturais](docs/adr/0001-foundation.md)
+- [Installation and maintenance](docs/INSTALL.md)
+- [Contributing](CONTRIBUTING.md)
+- [Architecture decisions](docs/adr/0001-foundation.md)
 
-## Estado da distribuição
+The linked documentation is currently in Portuguese.
 
-O código e os materiais identificados em [Escopo da licença](LICENSE_SCOPE.md) são distribuídos sob a Mozilla Public License 2.0 (MPL-2.0). Consulte o texto integral em [LICENSE](LICENSE). Preserve os avisos aplicáveis e disponibilize o código-fonte coberto conforme a licença.
+## License
+
+The code and materials identified in [License scope](LICENSE_SCOPE.md) are distributed under the Mozilla Public License 2.0 (MPL-2.0). See [LICENSE](LICENSE) for the full terms. Preserve applicable notices and make covered source code available as required by the license.
