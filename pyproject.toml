@@ -1,0 +1,24 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at https://mozilla.org/MPL/2.0/.
+# SPDX-License-Identifier: MPL-2.0
+
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maximus-automation-foundation"
+version = "0.1.0.dev0"
+description = "Fundação local para validar e planejar fluxos declarativos"
+readme = "README.md"
+license = "MPL-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+maximus-automation = "maximus_automation.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["maximus_automation*", "showcase*"]

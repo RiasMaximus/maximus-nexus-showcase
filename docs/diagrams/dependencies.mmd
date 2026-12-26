@@ -1,0 +1,42 @@
+%% SPDX-License-Identifier: MPL-2.0
+%% See LICENSE and LICENSE_SCOPE.md.
+flowchart LR
+  subgraph Existing["Implementado"]
+    CLI["CLI"]
+    Manifest["Validação de manifesto"]
+    Planning["Planejamento"]
+    Contracts["Contratos"]
+    CLI --> Manifest
+    CLI --> Planning
+    Manifest --> Contracts
+    Planning --> Contracts
+  end
+  subgraph Planned["Planejado"]
+    Workflow["Workflow Engine"]
+    Process["Process Manager"]
+    Persistence["Persistence Engine"]
+    Recovery["Recovery Engine"]
+    Backup["Backup Engine"]
+    Policy["Policy Engine"]
+    Validation["Validation Engine"]
+    Artifact["Artifact Manager"]
+    Event["Event Engine"]
+    Observability["Observability Engine"]
+    Dashboard["Dashboard"]
+    Workflow --> Process
+    Workflow --> Policy
+    Workflow --> Validation
+    Workflow --> Persistence
+    Workflow --> Recovery
+    Workflow --> Event
+    Recovery --> Persistence
+    Recovery --> Artifact
+    Backup --> Persistence
+    Backup --> Artifact
+    Validation --> Artifact
+    Event --> Persistence
+    Observability --> Event
+    Dashboard --> Persistence
+    Dashboard --> Artifact
+  end
+  Workflow -. contrato .-> Contracts

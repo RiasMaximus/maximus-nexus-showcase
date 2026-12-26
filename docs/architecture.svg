@@ -1,3 +1,9 @@
+<!--
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
+SPDX-License-Identifier: MPL-2.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
 <title id="title">MAXIMUS NEXUS conceptual workflow</title>
 <desc id="desc">An engineering objective enters a deterministic control layer. A replaceable execution adapter produces a candidate. Validation and independent review determine acceptance or a blocked result.</desc>

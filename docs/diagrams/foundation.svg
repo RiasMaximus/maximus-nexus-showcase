@@ -1,0 +1,26 @@
+<!--
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
+SPDX-License-Identifier: MPL-2.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 340" width="1050" height="340" role="img" aria-labelledby="title">
+<title id="title">Fluxo da fundação implementada</title>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#527397"/></marker></defs>
+<rect width="1050" height="340" rx="14" fill="#f4f7fb"/>
+<g font-family="system-ui, sans-serif" fill="#182d45"><text x="24" y="33" font-size="21" font-weight="700">Fundação implementada</text>
+<text x="24" y="54" font-size="13" fill="#3e5771">A CLI recebe o manifesto e apresenta o plano validado.</text>
+<path d="M189 153 H231" fill="none" stroke="#527397" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M368 153 H389 V85 H418" fill="none" stroke="#527397" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M368 153 H389 V192 H418" fill="none" stroke="#527397" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M650 85 H684 V134 H722" fill="none" stroke="#527397" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M650 192 H684 V146 H722" fill="none" stroke="#527397" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M300 185 V273 H722" fill="none" stroke="#527397" stroke-width="2" marker-end="url(#arrow)"/>
+<g><rect x="24" y="120" width="165" height="65" rx="9" fill="#e2efff" stroke="#527da9" stroke-width="1.5"/><text x="36" y="145" font-size="16" font-weight="700">Manifesto</text><text x="36" y="166" font-size="12" fill="#3e5771">JSON local</text></g>
+<g><rect x="231" y="120" width="137" height="65" rx="9" fill="#e2efff" stroke="#527da9" stroke-width="1.5"/><text x="243" y="145" font-size="16" font-weight="700">CLI</text><text x="243" y="166" font-size="12" fill="#3e5771">Entrada e saída</text></g>
+<g><rect x="418" y="52" width="232" height="65" rx="9" fill="#e2efff" stroke="#527da9" stroke-width="1.5"/><text x="430" y="77" font-size="16" font-weight="700">Validação</text><text x="430" y="98" font-size="12" fill="#3e5771">Campos e referências</text></g>
+<g><rect x="418" y="160" width="232" height="65" rx="9" fill="#e2efff" stroke="#527da9" stroke-width="1.5"/><text x="430" y="185" font-size="16" font-weight="700">Planejamento</text><text x="430" y="206" font-size="12" fill="#3e5771">Camadas e ciclos</text></g>
+<g><rect x="722" y="106" width="220" height="65" rx="9" fill="#e2efff" stroke="#527da9" stroke-width="1.5"/><text x="734" y="131" font-size="16" font-weight="700">Contratos</text><text x="734" y="152" font-size="12" fill="#3e5771">Tipos imutáveis</text></g>
+<g><rect x="722" y="242" width="220" height="65" rx="9" fill="#e2efff" stroke="#527da9" stroke-width="1.5"/><text x="734" y="267" font-size="16" font-weight="700">Resultado</text><text x="734" y="288" font-size="12" fill="#3e5771">JSON na saída padrão</text></g>
+<text x="24" y="320" font-size="12" fill="#3e5771">Operações declaradas permanecem sem execução.</text></g>
+</svg>

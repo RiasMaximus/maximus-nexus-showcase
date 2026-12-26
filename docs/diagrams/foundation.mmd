@@ -1,0 +1,9 @@
+%% SPDX-License-Identifier: MPL-2.0
+%% See LICENSE and LICENSE_SCOPE.md.
+flowchart LR
+  File["Manifesto JSON local"] --> CLI["CLI"]
+  CLI --> Validation["Validação de manifesto"]
+  CLI --> Planning["Planejamento estático"]
+  Validation --> Contracts["Contratos imutáveis"]
+  Planning --> Contracts
+  CLI --> Output["Resultado JSON"]

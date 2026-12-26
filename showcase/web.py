@@ -1,3 +1,8 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at https://mozilla.org/MPL/2.0/.
+# SPDX-License-Identifier: MPL-2.0
+
 """Loopback-only dashboard for the synthetic workflow examples."""
 
 import argparse
@@ -113,8 +118,20 @@ def render(key: str = "accepted") -> str:
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url = urlsplit(self.path)
-        key = parse_qs(url.query).get("scenario", ["accepted"])[0]
-        if url.path != "/" or key not in SCENARIOS:
+        if url.path != "/":
+            self.send_error(404)
+            return
+        try:
+            query = parse_qs(url.query, keep_blank_values=True, max_num_fields=10)
+        except ValueError:
+            self.send_error(400)
+            return
+        selectors = query.get("scenario", ["accepted"])
+        if len(selectors) != 1 or not selectors[0]:
+            self.send_error(400)
+            return
+        key = selectors[0]
+        if key not in SCENARIOS:
             self.send_error(404)
             return
         body = render(key).encode("utf-8")

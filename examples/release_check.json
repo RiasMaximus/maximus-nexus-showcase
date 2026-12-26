@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "id": "release-check",
+  "steps": [
+    {"id": "inventory", "operation": "files.inventory", "depends_on": []},
+    {"id": "checksums", "operation": "files.checksums", "depends_on": ["inventory"]},
+    {"id": "structure", "operation": "files.structure", "depends_on": ["inventory"]},
+    {"id": "report", "operation": "report.generate", "depends_on": ["checksums", "structure"]}
+  ]
+}
